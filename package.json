@@ -49,6 +49,7 @@
 		"prettier:check": "prettier --check .",
 		"prettier:fix": "prettier --write .",
 		"release-it": "release-it --config='./release-it.config.ts'",
+		"test:check": "vitest run --passWithNoTests --coverage",
 		"typescript:check": "tsc"
 	},
 	"type": "module",
