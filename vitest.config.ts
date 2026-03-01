@@ -8,6 +8,7 @@ export default defineConfig({
 			reporter: [`text`],
 		},
 		environment: `node`,
+		globalSetup: [`./testing/entrypoint.ts`],
 		hookTimeout: 600000,
 		projects: [
 			{
