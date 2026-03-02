@@ -51,6 +51,7 @@
 		"release-it": "release-it --config='./release-it.config.ts'",
 		"test:check": "vitest run --passWithNoTests --coverage",
 		"test:check:integration": "vitest run --passWithNoTests --project integration",
+		"test:check:unit": "vitest run --passWithNoTests --project unit",
 		"typescript:check": "tsc"
 	},
 	"type": "module",
