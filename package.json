@@ -50,6 +50,7 @@
 		"prettier:fix": "prettier --write .",
 		"release-it": "release-it --config='./release-it.config.ts'",
 		"test:check": "vitest run --passWithNoTests --coverage",
+		"test:check:integration": "vitest run --passWithNoTests --project integration",
 		"typescript:check": "tsc"
 	},
 	"type": "module",
