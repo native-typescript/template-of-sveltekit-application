@@ -119,6 +119,10 @@ npm run release-it
 
 to make a release.
 
+### Testing
+
+The tests are using [Vitest](https://vitest.dev).
+
 ### TypeScript
 
 [TypeScript](https://www.typescriptlang.org) is used for development.
