@@ -7,6 +7,9 @@
 	"bugs": {
 		"url": "https://github.com/native-typescript/template-of-sveltekit-application/issues"
 	},
+	"dependencies": {
+		"arktype": "3.0.11"
+	},
 	"description": "",
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
