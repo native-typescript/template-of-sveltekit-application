@@ -75,6 +75,7 @@
 		"sveltekit:synchronize": "svelte-kit sync",
 		"test:check": "vitest run --passWithNoTests --coverage",
 		"test:check:integration": "vitest run --passWithNoTests --project integration",
+		"test:check:system": "vitest run --passWithNoTests --project system",
 		"test:check:unit": "vitest run --passWithNoTests --project unit"
 	},
 	"type": "module",
