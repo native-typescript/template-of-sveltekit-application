@@ -1397,6 +1397,51 @@ export default [
 		},
 	},
 	{
+		files: [`./**/*.stories.{js,ts}`],
+		rules: {
+			"import-x/no-default-export": [`off`],
+			"no-restricted-imports": [
+				`warn`,
+				{
+					patterns: [
+						{
+							message: `Do not use a shallower index file.`,
+							regex: `^\\.\\.\\/(?:(?:\\.\\.\\/){0,})index\\.(?:js|ts)$`,
+						},
+						{
+							message: `Do not use a shallower module file.`,
+							regex: `^\\.\\.\\/(?:(?:\\.\\.\\/){0,})module\\.(?:js|ts)$`,
+						},
+						{
+							message: `Do not use the local index file.`,
+							regex: `^\\.\\/index\\.(?:js|ts)$`,
+						},
+						{
+							message: `Do not use the local module file.`,
+							regex: `^\\.\\/module\\.(?:js|ts)$`,
+						},
+						{
+							message: `The import is too deep. Use a shallower module file.`,
+							regex: `^\\.\\.\\/(?:(?:\\.\\.\\/){0,})(?:(?:(?!\\.\\.\\/)[^\\/]+\\/){2,})module\\.(?:js|ts)$`,
+						},
+						{
+							message: `The import is too deep. Use a shallower module file.`,
+							regex: `^\\.\\/(?:(?:[^\\/]+\\/){2,})module\\.(?:js|ts)$`,
+						},
+						{
+							message: `Use a module file.`,
+							regex: `^\\.\\.\\/(?:(?:\\.\\.\\/){0,})(?:(?:(?!\\.\\.)(?:[^\\/]+)\\/){1,})(?!module\\.(?:js|ts)$)[^\\/]+$`,
+						},
+						{
+							message: `Use a module file.`,
+							regex: `^\\.\\/(?:(?:[^\\/]+\\/){1,})(?!module\\.(?:js|ts)$)[^\\/]+$`,
+						},
+					],
+				},
+			],
+		},
+	},
+	{
 		files: [`./**/*.test.{js,ts}`],
 		rules: {
 			"import-x/no-default-export": [`off`],
@@ -1629,6 +1674,10 @@ export default [
 	},
 	{
 		files: [`./release-it.config.ts`],
+		rules: {"import-x/no-default-export": [`off`]},
+	},
+	{
+		files: [`./storybook/main.ts`, `./storybook/preview.ts`],
 		rules: {"import-x/no-default-export": [`off`]},
 	},
 	{
