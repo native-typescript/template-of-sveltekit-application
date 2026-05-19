@@ -9,7 +9,6 @@ export default async function determineConfig(
 	const {building_} = await import(`./building/module.ts`);
 	const svelteKitPlugins = (await sveltekit({
 		compilerOptions: {runes: true},
-		// eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
 		...(building_.instances_.environment_.environment.adapter === null ?
 			{}
 		:	{adapter: building_.instances_.environment_.environment.adapter}),
@@ -99,7 +98,7 @@ export default async function determineConfig(
 					},
 				},
 				define: {
-					__SHOULD_PRERENDER__: ({none: `\`auto\``} as const)[
+					__SHOULD_PRERENDER__: ({node: false, none: `\`auto\``} as const)[
 						building_.instances_.environment_.environment.typeOfAdapter
 					],
 				},
