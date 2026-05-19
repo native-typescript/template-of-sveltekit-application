@@ -17,7 +17,7 @@
 		"forceConsistentCasingInFileNames": false,
 		"isolatedDeclarations": false,
 		"isolatedModules": true,
-		"lib": ["ES2025", "ESNext.Array", "ESNext.TypedArrays"],
+		"lib": ["DOM", "ES2025", "ESNext.Array", "ESNext.TypedArrays"],
 		"libReplacement": false,
 		"maxNodeModuleJsDepth": 0,
 		"module": "node18",
@@ -52,13 +52,18 @@
 		"suppressExcessPropertyErrors": false,
 		"suppressImplicitAnyIndexErrors": false,
 		"target": "es2024",
-		"types": ["node"],
+		"types": ["$app/types", "node"],
 		"useDefineForClassFields": false,
 		"useUnknownInCatchVariables": true,
 		"verbatimModuleSyntax": true
 	},
 	"exclude": ["./.git", "./node_modules"],
-	"extends": [],
-	"include": ["./**/*"],
+	"extends": ["$app/tsconfig"],
+	"include": [
+		"./**/*",
+		"./.svelte-kit/ambient.d.ts",
+		"./.svelte-kit/non-ambient.d.ts",
+		"./.svelte-kit/types/**/*"
+	],
 	"references": []
 }
