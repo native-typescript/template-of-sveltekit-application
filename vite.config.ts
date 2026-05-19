@@ -35,7 +35,18 @@ export default defineConfig(async function determineConfig(
 			// eslint-disable-next-line @typescript-eslint/no-deprecated
 			src: `./source`,
 		},
-		paths: {assets: ``, base: ``, relative: false},
+		paths: {
+			assets: ``,
+			base:
+				(
+					building_.instances_.environment_.environment.configurationOfHosting
+						.basePath === null
+				) ?
+					``
+				:	building_.instances_.environment_.environment.configurationOfHosting
+						.basePath,
+			relative: false,
+		},
 		prebundleSvelteLibraries: false,
 		preprocess: [vitePreprocessor],
 	})) satisfies readonly Plugin<unknown>[];
