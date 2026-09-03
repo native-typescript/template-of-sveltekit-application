@@ -57,7 +57,7 @@
 		"useUnknownInCatchVariables": true,
 		"verbatimModuleSyntax": true
 	},
-	"exclude": ["./.git", "./node_modules"],
+	"exclude": ["./.git", "./node_modules", "./source/service-worker"],
 	"extends": ["$app/tsconfig"],
 	"include": [
 		"./**/*",
