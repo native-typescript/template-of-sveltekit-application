@@ -1,1 +1,1 @@
-export type * as sveltekit_ from "./index.ts";
+export * as sveltekit_ from "./index.ts";
