@@ -44,9 +44,11 @@
     - index.ts – Index;
     - instances – Instances of the core modules;
     - module.ts – Module;
+  - service-worker – Service worker code;
+    - core – Core modules;
+    - entrypoint.ts – Entrypoint;
   - static-assets – Static assets to be served by the application;
 - [stylelint.config.ts](https://stylelint.io/user-guide/configure) – Configuration of [Stylelint](https://stylelint.io);
-- [vite.config.ts](https://vite.dev/config/) – [Vite](https://vite.dev/) and [SvelteKit](https://svelte.dev/docs/kit/configuration) configuration;
 - testing – Testing code;
   - core – Core modules;
   - docker-compose.yaml – Configuration of [Docker Compose](https://docs.docker.com/compose) for the tests;
@@ -56,7 +58,7 @@
   - instances – Instances of the core modules;
   - module.ts – Module;
 - [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) – Configuration of [TypeScript](https://www.typescriptlang.org);
-- [vite.config.ts](https://vite.dev/config/) – Configuration of [Vite](https://vitejs.dev);
+- [vite.config.ts](https://vite.dev/config/) – [Vite](https://vite.dev/) and [SvelteKit](https://svelte.dev/docs/kit/configuration) configuration;
 
 ## Development setup
 
