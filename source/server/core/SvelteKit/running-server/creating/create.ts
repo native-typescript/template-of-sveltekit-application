@@ -11,7 +11,7 @@ export async function create(
 ): Promise<Server<typeof IncomingMessage, typeof ServerResponse>> {
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-type-assertion
 	const {handler} = (await import(
-		/* @vite-ignore */ `${import.meta.dirname}/../../../handler.js`
+		/* @vite-ignore */ `${import.meta.dirname}/../handler.js`
 	)) as {readonly handler: RequestListener};
 	const server = (await determining_.determine(tls, handler)) satisfies Server;
 	return server;
