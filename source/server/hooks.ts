@@ -1,5 +1,9 @@
 import type {RequestEvent} from "@sveltejs/kit";
 import type {ResolveOptions} from "@sveltejs/kit/hooks";
+/**
+ *	Ensure Vite keeps this file as a separate chunk by calling `await`.
+ */
+await Promise.resolve();
 import(`./entrypoint.ts`);
 declare global {
 	// eslint-disable-next-line @typescript-eslint/no-namespace
