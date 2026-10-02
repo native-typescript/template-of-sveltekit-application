@@ -5,8 +5,13 @@ const vitePreprocessor = vitePreprocess({});
 export default defineConfig(async function determineConfig(
 	env: ConfigEnv,
 ): Promise<UserConfig> {
+	const {building_} = await import(`./building/module.ts`);
 	const svelteKitPlugins = (await sveltekit({
 		compilerOptions: {runes: true},
+		// eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+		...(building_.instances_.environment_.environment.adapter === null ?
+			{}
+		:	{adapter: building_.instances_.environment_.environment.adapter}),
 		csrf: {trustedOrigins: []},
 		env: {dir: `.`},
 		// eslint-disable-next-line @typescript-eslint/no-deprecated
@@ -81,7 +86,11 @@ export default defineConfig(async function determineConfig(
 						treeshake: true,
 					},
 				},
-				define: {__SHOULD_PRERENDER__: `\`auto\``},
+				define: {
+					__SHOULD_PRERENDER__: ({none: `\`auto\``} as const)[
+						building_.instances_.environment_.environment.typeOfAdapter
+					],
+				},
 				experimental: {},
 				plugins: plugins,
 				ssr: {external: true},
