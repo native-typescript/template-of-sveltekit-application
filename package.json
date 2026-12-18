@@ -13,7 +13,7 @@
 		"arktype": "3.0.11",
 		"cookie": "2.0.2"
 	},
-	"description": "",
+	"description": "A template of a SvelteKit application.",
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/types": "21.3.0",
