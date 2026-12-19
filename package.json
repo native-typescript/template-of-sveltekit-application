@@ -87,5 +87,5 @@
 		"test:check:unit": "node --env-file-if-exists='./.env' --test --test-global-setup='./testing/entrypoint.ts' '**/*.unit.test.ts'"
 	},
 	"type": "module",
-	"version": "14.0.0"
+	"version": "15.0.0"
 }
