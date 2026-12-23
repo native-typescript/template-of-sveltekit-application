@@ -88,5 +88,5 @@
 		"test:check:unit": "node --env-file-if-exists='./.env' ./node_modules/.bin/vitest run --passWithNoTests --project unit"
 	},
 	"type": "module",
-	"version": "17.0.0"
+	"version": "18.0.0"
 }
