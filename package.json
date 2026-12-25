@@ -48,7 +48,7 @@
 		"stylelint": "18.2.0",
 		"stylelint-order": "9.0.0",
 		"svelte": "5.61.1",
-		"svelte-check": "4.8.1",
+		"svelte-check": "4.8.2",
 		"svelte-eslint-parser": "1.13.0",
 		"testcontainers": "12.2.3",
 		"typescript": "6.0.3",
